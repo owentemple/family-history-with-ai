@@ -37,6 +37,12 @@ You don't need to be a programmer. Only the privacy programs use the command lin
 
 To use these files, click the green **Code** button on GitHub and choose **Download ZIP**.
 
+## What software do I need?
+
+Any genealogy program that keeps sources and notes for each person and can export a GEDCOM file. We use RootsMagic, which can also mark each parent as proven, disproven or disputed. If yours can't, put the proof mark on the first line of the person's note: "Father: Direct. Mother: Not yet judged."
+
+Keep your master tree somewhere only you can change it, not in a shared online tree.
+
 ## Before you share a tree
 
 Read [privacy/README.md](privacy/README.md). The programs there are a help, not a guarantee. You still have to read what you publish.
