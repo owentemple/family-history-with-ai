@@ -4,7 +4,7 @@ A way to research your family with an AI helper and still be able to believe the
 
 AI is fast, patient and good at reading old handwriting. It can also sound sure when it's wrong. One wrong parent puts every ancestor above them in the wrong family. This kit is a set of habits, templates and two small programs meant to stop that.
 
-You can see the method at work on [our family site](https://owentemple.com/family/).
+You can see the method at work on [our family site](https://owentemple.com/family/), and read [how it was made](https://owentemple.com/family/how/).
 
 ## The short version
 
