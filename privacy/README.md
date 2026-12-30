@@ -5,7 +5,7 @@ These two programs work on GEDCOM files, the format genealogy programs use to sh
 - `make_public_copy.py` writes a new file without living people. It never changes your original.
 - `check_public_copy.py` checks the new file separately. If the check fails, the new file isn't saved.
 
-> **This is a help, not a guarantee.** It has been tested on one real tree, exported from RootsMagic, and on made-up ones. Other programs write their files differently. Read the new file yourself before you share it. If a mistake could hurt someone, don't rely on this.
+> **This is a help, not a guarantee.** It has been tested on one real tree of about 3,100 people, exported from both RootsMagic and Ancestry, and on made-up ones. Other programs write their files differently. Read the new file yourself before you share it. If a mistake could hurt someone, don't rely on this.
 
 Your genealogy program may have its own "hide living people" option. Check what it does. When we tested one, it hid the names but left the exact birth dates.
 
