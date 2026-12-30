@@ -1,0 +1,10 @@
+# Never upload a real family tree by accident.
+*.ged
+*.GED
+*.gedcom
+*.rmtree
+*.ftm
+*.unchecked
+!example/oakhollow-family.ged
+__pycache__/
+.DS_Store

@@ -1,0 +1,135 @@
+0 HEAD
+1 SOUR MADE-UP-EXAMPLE
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 SUBM @U1@
+0 @U1@ SUBM
+1 NAME Wren Oakhollow
+1 EMAIL wren@example.com
+0 @I1@ INDI
+1 NAME Tobias /Oakhollow/
+1 SEX M
+1 BIRT
+2 DATE ABT 1812
+2 PLAC Fernwick, Marrow County
+1 DEAT
+2 DATE 9 NOV 1879
+2 PLAC Fernwick, Marrow County
+2 SOUR @S1@
+3 PAGE Will Book C, p. 114
+1 FAMS @F1@
+0 @I2@ INDI
+1 NAME Mercy /Pell/
+1 SEX F
+1 NOTE Edmund's mother. See templates/proof-argument.md.
+1 FAMS @F1@
+0 @I3@ INDI
+1 NAME Edmund Pell /Oakhollow/
+1 SEX M
+1 BIRT
+2 DATE 3 MAR 1846
+2 PLAC Fernwick, Marrow County
+1 DEAT Y
+1 FAMC @F1@
+1 FAMS @F2@
+0 @I4@ INDI
+1 NAME Lavinia /Thistlemere/
+1 SEX F
+1 BIRT
+2 DATE 1851
+1 DEAT
+2 DATE 1920
+1 FAMS @F2@
+0 @I5@ INDI
+1 NAME Rufus /Oakhollow/
+1 SEX M
+1 BIRT
+2 DATE 22 JUL 1888
+1 DEAT
+2 DATE 4 FEB 1961
+2 SOUR @S2@
+3 PAGE Number: 000-12-3456; Issue State: Nowhere
+1 FAMC @F2@
+1 FAMS @F3@
+0 @I6@ INDI
+1 NAME Odette /Quillmarsh/
+1 SEX F
+1 BIRT
+2 DATE 1894
+1 DEAT
+2 DATE 1970
+1 NOTE Known in the family as Dettie. Her granddaughter Wren Oakhollow has the q
+2 CONC uilt.
+1 FAMS @F3@
+0 @I7@ INDI
+1 NAME Jasper /Oakhollow/
+1 SEX M
+1 BIRT
+2 DATE 11 MAY 1931
+1 DEAT
+2 DATE 30 AUG 2004
+2 PLAC Fernwick, Marrow County
+1 OBJE
+2 FILE /Users/example/photos/jasper.jpg
+1 FAMC @F3@
+1 FAMS @F4@
+0 @I8@ INDI
+1 NAME Linnet /Dunmarrow/
+1 SEX F
+1 BIRT
+2 DATE 2 OCT 1936
+2 PLAC Port Alder
+1 RESI
+2 PLAC 14 Example Lane, Port Alder
+2 PHON (555) 555-0100
+1 FAMS @F4@
+0 @I9@ INDI
+1 NAME Wren /Oakhollow/
+1 SEX F
+1 BIRT
+2 DATE 19 JAN 1965
+1 FAMC @F4@
+0 @I10@ INDI
+1 NAME Corwin /Oakhollow/
+1 SEX M
+1 BIRT
+2 DATE 8 JUN 1968
+1 DEAT Y
+1 FAMC @F4@
+0 @I11@ INDI
+1 NAME Isolde /Oakhollow/
+1 SEX F
+1 FAMC @F4@
+0 @F1@ FAM
+1 HUSB @I1@
+1 WIFE @I2@
+1 CHIL @I3@
+0 @F2@ FAM
+1 HUSB @I3@
+1 WIFE @I4@
+1 CHIL @I5@
+1 MARR
+2 DATE 14 FEB 1877
+2 PLAC Marrow County
+0 @F3@ FAM
+1 HUSB @I5@
+1 WIFE @I6@
+1 CHIL @I7@
+1 MARR
+2 DATE 1922
+0 @F4@ FAM
+1 HUSB @I7@
+1 WIFE @I8@
+1 CHIL @I9@
+1 CHIL @I10@
+1 CHIL @I11@
+1 MARR
+2 DATE 6 SEP 1960
+2 PLAC Port Alder
+0 @S1@ SOUR
+1 TITL Marrow County Will Book C, 1870-1884
+0 @S2@ SOUR
+1 TITL Social Security Death Index (made up)
+0 TRLR
